@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>住宅リフォームLP ワイヤーフレーム</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:#f5f5f0;color:#1a1a1a;padding:24px}
+.wf{width:100%;max-width:900px;margin:0 auto}
+.page-title{font-size:13px;font-weight:500;color:#666;letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
+.section{border:1.5px solid #ccc;border-radius:8px;margin-bottom:10px;overflow:hidden;background:#fff}
+.sec-head{padding:8px 12px;border-bottom:1px solid #e5e5e5;display:flex;align-items:center;justify-content:space-between;background:#f9f9f7}
+.sec-name{font-size:12px;font-weight:500;color:#1a1a1a}
+.sec-tag{font-size:10px;color:#888;border:0.5px solid #ccc;border-radius:4px;padding:1px 6px}
+.sec-body{padding:10px 12px}
+.row{display:flex;gap:8px;margin-bottom:8px}
+.row:last-child{margin-bottom:0}
+.block{background:#f5f5f0;border:0.5px solid #ddd;border-radius:6px;padding:6px 10px;font-size:11px;color:#555;line-height:1.4}
+.block.accent{background:#e6f1fb;border-color:#b5d4f4;color:#0c447c}
+.block.cta{background:#eaf3de;border-color:#c0dd97;color:#3b6d11}
+.block.warn{background:#faeeda;border-color:#fac775;color:#854f0b}
+.img-ph{background:#ebebeb;border:0.5px dashed #bbb;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:11px;color:#999}
+.flex1{flex:1}.flex2{flex:2}.flex3{flex:3}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.cols4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px}
+.cols6{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.span2{grid-column:span 2}
+.note{font-size:10px;color:#999;margin-top:4px;font-style:italic}
+.badge{display:inline-block;font-size:10px;padding:2px 7px;border-radius:4px;background:#f0f0ec;color:#666;border:0.5px solid #ddd;margin-right:4px}
+</style>
+</head>
+<body>
+<div class="wf">
+
+<div class="page-title">住宅リフォームLP — ワイヤーフレーム</div>
+
+<!-- HEADER -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">ヘッダー（固定）</span><span class="sec-tag">sticky</span></div>
+  <div class="sec-body">
+    <div class="row">
+      <div class="block" style="width:140px">🏠 〇〇リフォーム<br><span style="font-size:10px">東京23区 有資格者直接担当</span></div>
+      <div class="block flex1" style="text-align:center;font-size:10px;color:#999">サブナビ：まず確認 ／ 不安解消 ／ メニュー ／ 補助金 ／ 流れ ／ 口コミ ／ FAQ</div>
+      <div class="block" style="width:60px;text-align:center">📞 電話番号</div>
+      <div class="block cta" style="width:80px;text-align:center">無料見積り</div>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">FV / ヒーロー</span><span class="sec-tag">画像背景+オーバーレイ</span></div>
+  <div class="sec-body">
+    <div class="row" style="height:240px">
+      <div class="img-ph flex3" style="height:240px;position:relative">
+        <div style="text-align:center">
+          <div style="font-size:10px;color:#999;margin-bottom:8px">📷 リフォーム後のLDK写真（高解像度）</div>
+          <div class="block accent" style="display:inline-block;margin-bottom:6px">📋 申込時に金額確定・追加費用なし</div><br>
+          <div style="font-size:13px;font-weight:500;color:#1a1a1a;margin-bottom:4px">築20年以上の住まいを<br>安心してリフォームしたい方へ。</div>
+          <div style="font-size:10px;color:#555;margin-bottom:8px">東京23区に特化した有資格者が直接担当。<br>現地調査・お見積もりは完全無料です。</div>
+          <div class="row" style="justify-content:center;gap:6px;margin-bottom:6px">
+            <div class="block" style="text-align:center;min-width:70px"><div style="font-size:16px;font-weight:500">500+</div><div style="font-size:10px">施工実績</div></div>
+            <div class="block" style="text-align:center;min-width:70px"><div style="font-size:16px;font-weight:500">4.8</div><div style="font-size:10px">Googleクチコミ</div></div>
+            <div class="block" style="text-align:center;min-width:70px"><div style="font-size:16px;font-weight:500">98%</div><div style="font-size:10px">顧客満足度</div></div>
+          </div>
+          <div style="font-size:10px;color:#999;margin-bottom:6px">✓ 現地調査無料 ｜ ✓ 営業なし ｜ ✓ キャンセル無料</div>
+          <div class="row" style="justify-content:center;gap:6px">
+            <div class="block cta" style="padding:6px 16px">無料見積もりを申し込む</div>
+            <div class="block" style="padding:6px 12px">📞 電話で相談する</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TRUST BAR -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">認定・信頼バー</span><span class="sec-tag">ロゴ帯</span></div>
+  <div class="sec-body">
+    <div class="row">
+      <div class="block" style="font-size:10px">建設業許可取得</div>
+      <div class="block" style="font-size:10px">LIXIL取扱店</div>
+      <div class="block" style="font-size:10px">TOTO取扱店</div>
+      <div class="block" style="font-size:10px">Panasonic取扱店</div>
+      <div class="block accent" style="font-size:10px">🏛 省エネ2026対応</div>
+      <div class="block warn" style="font-size:10px">🏆 地域優良店</div>
+      <div class="block" style="font-size:10px">⭐ Google 4.8</div>
+    </div>
+  </div>
+</div>
+
+<!-- TARGET -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">ターゲット分岐</span><span class="sec-tag">対象者セレクト</span></div>
+  <div class="sec-body">
+    <div style="font-size:11px;color:#555;text-align:center;margin-bottom:8px">あなたはどちらですか？</div>
+    <div class="cols2">
+      <div class="block">🏠 キッチン・水回りを<br>リフォームしたい</div>
+      <div class="block">♿ バリアフリーに<br>したい</div>
+    </div>
+    <div class="note" style="text-align:center">※ どんなケースでも対応 / まずはご相談ください</div>
+  </div>
+</div>
+
+<!-- WORRY -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">不安解消セクション</span><span class="sec-tag">2×2グリッド固定</span></div>
+  <div class="sec-body">
+    <div style="font-size:11px;color:#555;text-align:center;margin-bottom:8px">こんなお悩みはありませんか？</div>
+    <div class="cols2" style="margin-bottom:8px">
+      <div class="block">😟 追加費用が怖い</div>
+      <div class="block">📞 しつこい営業が嫌だ</div>
+      <div class="block">🔧 工事の質が心配</div>
+      <div class="block">💬 希望が伝わるか不安</div>
+    </div>
+    <div class="block cta" style="text-align:center">✅ 申込時に金額確定。お客様都合の変更がない限り追加費用は発生しません</div>
+  </div>
+</div>
+
+<!-- GUARANTEE -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">3つの安心保証</span><span class="sec-tag">4枚グリッド</span></div>
+  <div class="sec-body">
+    <div class="cols4">
+      <div class="block cta" style="text-align:center">💴<br>追加費用<br>ゼロ保証</div>
+      <div class="block" style="text-align:center">🚫<br>営業・催促<br>一切なし</div>
+      <div class="block" style="text-align:center">🛡<br>施工後1年間<br>無償対応</div>
+      <div class="block warn" style="text-align:center">↩<br>契約前<br>キャンセル無料</div>
+    </div>
+  </div>
+</div>
+
+<!-- WHY PRICE -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">適正価格の理由</span><span class="sec-tag">3カラム</span></div>
+  <div class="sec-body">
+    <div class="cols3">
+      <div class="block">📍 地域密着<br>中間マージンゼロ</div>
+      <div class="block">📅 20年の経験で<br>無駄のない工程設計</div>
+      <div class="block">📄 相見積もり歓迎<br>明朗な内訳提示</div>
+    </div>
+  </div>
+</div>
+
+<!-- REASONS -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">選ばれる5つの理由</span><span class="sec-tag">3+2 中央揃え / 6列グリッド</span></div>
+  <div class="sec-body">
+    <div class="cols6" style="margin-bottom:6px">
+      <div class="block span2" style="text-align:center">⚠ REASON 01<br>有資格者が直接ご担当</div>
+      <div class="block span2" style="text-align:center">💴 REASON 02<br>申込時に金額確定</div>
+      <div class="block span2" style="text-align:center">📋 REASON 03<br>補助金まるごとサポート</div>
+    </div>
+    <div class="cols6">
+      <div class="block" style="grid-column:2/span 2;text-align:center">✓ REASON 04<br>東京23区・地域密着20年超</div>
+      <div class="block" style="grid-column:4/span 2;text-align:center">👥 REASON 05<br>ご夫婦で安心の対話重視</div>
+    </div>
+    <div class="note">各カード：[アイコン] 見出し横並び + 本文テキスト</div>
+  </div>
+</div>
+
+<!-- SUBSIDY -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">補助金セクション</span><span class="sec-tag">4カラム</span></div>
+  <div class="sec-body">
+    <div class="block" style="margin-bottom:8px;border-left:3px solid #639922;border-radius:0 6px 6px 0">
+      <span style="font-weight:500;color:#3b6d11">なぜ補助金があるのですか？</span><br>
+      <span style="font-size:10px">2050年カーボンニュートラル実現に向け…<strong>2026年も手厚い補助金制度</strong>が継続。<strong>すべての世帯が対象</strong>になります。</span>
+    </div>
+    <div class="cols4">
+      <div class="block cta" style="text-align:center">🏠<br>みらいエコ住宅2026<br>最大200万円</div>
+      <div class="block cta" style="text-align:center">🪟<br>先進的窓リノベ2026<br>最大200万円</div>
+      <div class="block cta" style="text-align:center">🚿<br>給湯省エネ2026<br>最大18万円</div>
+      <div class="block cta" style="text-align:center">♿<br>介護保険住宅改修<br>最大20万円</div>
+    </div>
+    <div class="block" style="margin-top:8px;font-size:10px">🔗 住宅省エネ2026キャンペーン【公式】（国土交通省）— 申請サポート無料</div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">リフォームメニュー</span><span class="sec-tag">3×2グリッド固定</span></div>
+  <div class="sec-body">
+    <div class="cols3">
+      <div class="img-ph" style="height:70px">📷 キッチン写真</div>
+      <div class="img-ph" style="height:70px">📷 浴室写真</div>
+      <div class="img-ph" style="height:70px">📷 トイレ写真</div>
+      <div class="img-ph" style="height:70px">📷 内装写真</div>
+      <div class="img-ph" style="height:70px">📷 外壁写真</div>
+      <div class="img-ph" style="height:70px">📷 バリアフリー写真</div>
+    </div>
+    <div class="note">各カード：写真 → タイトル → 説明文（3列固定）</div>
+  </div>
+</div>
+
+<!-- PACK -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">セットプラン</span><span class="sec-tag">3カラム</span></div>
+  <div class="sec-body">
+    <div class="cols3">
+      <div class="block cta">水回り4点セットプラン<br><span style="font-size:10px">キッチン・風呂・トイレ・洗面</span></div>
+      <div class="block warn">省エネ+快適リノベプラン<br><span style="font-size:10px">断熱・窓・設備一体</span></div>
+      <div class="block accent">バリアフリー安心プラン<br><span style="font-size:10px">手すり・段差解消・浴室</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- FLOW -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">ご利用の流れ</span><span class="sec-tag">縦タイムライン</span></div>
+  <div class="sec-body">
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <div class="block accent" style="font-size:10px">1. お問い合わせ<br>（無料）</div>
+      <div style="color:#bbb">→</div>
+      <div class="block" style="font-size:10px">2. 現地調査<br>（無料・60〜90分）</div>
+      <div style="color:#bbb">→</div>
+      <div class="block" style="font-size:10px">3. お見積もり<br>（金額確定）</div>
+      <div style="color:#bbb">→</div>
+      <div class="block" style="font-size:10px">4. ご契約・着工</div>
+      <div style="color:#bbb">→</div>
+      <div class="block cta" style="font-size:10px">5. お引き渡し<br>（1年保証付き）</div>
+    </div>
+  </div>
+</div>
+
+<!-- VOICE -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">お客様の声</span><span class="sec-tag">3カラム</span></div>
+  <div class="sec-body">
+    <div class="cols3">
+      <div class="block"><span style="font-size:10px">⭐⭐⭐⭐⭐</span><br><span style="font-size:10px;font-weight:500">きっかけ → 不安 → 結果</span><br><span style="font-size:10px">〇〇様 / 40代 / 戸建て</span></div>
+      <div class="block"><span style="font-size:10px">⭐⭐⭐⭐⭐</span><br><span style="font-size:10px;font-weight:500">きっかけ → 不安 → 結果</span><br><span style="font-size:10px">〇〇様 / 60代 / マンション</span></div>
+      <div class="block"><span style="font-size:10px">⭐⭐⭐⭐⭐</span><br><span style="font-size:10px;font-weight:500">きっかけ → 不安 → 結果</span><br><span style="font-size:10px">〇〇様 / 50代 / 戸建て</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- USEFUL -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">お役立ち情報</span><span class="sec-tag">2×2グリッド</span></div>
+  <div class="sec-body">
+    <div class="cols2">
+      <div class="block">⚠ 悪徳業者の見分け方</div>
+      <div class="block">📋 見積書のチェックポイント</div>
+      <div class="block">💰 リフォーム費用の抑え方</div>
+      <div class="block">🏠 工期中の生活について</div>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">よくある質問</span><span class="sec-tag">アコーディオン</span></div>
+  <div class="sec-body">
+    <div class="block" style="margin-bottom:6px">Q. 申込時に金額は確定しますか？<span style="float:right">＋</span></div>
+    <div class="block" style="margin-bottom:6px">Q. 補助金は使えますか？<span style="float:right">＋</span></div>
+    <div class="block" style="margin-bottom:6px">Q. 戸建て・マンション両方対応？<span style="float:right">＋</span></div>
+    <div class="block" style="margin-bottom:6px">Q. 見積書の内訳は教えてもらえますか？<span style="float:right">＋</span></div>
+    <div class="block">Q. 工事中の仮住まいは必要ですか？<span style="float:right">＋</span></div>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">最終CTA</span><span class="sec-tag">3ボタン</span></div>
+  <div class="sec-body">
+    <div style="text-align:center;font-size:12px;color:#555;margin-bottom:8px">まず、無料で費用を確認してみませんか？</div>
+    <div class="cols3">
+      <div class="block cta" style="text-align:center">📧 無料見積もり申込<br><span style="font-size:10px">24時間受付</span></div>
+      <div class="block" style="text-align:center">📞 お電話でご相談<br><span style="font-size:10px">9:00〜18:00 土日祝OK</span></div>
+      <div class="block warn" style="text-align:center">📚 施工事例集を<br>無料請求</div>
+    </div>
+  </div>
+</div>
+
+<!-- FORM -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">お問い合わせフォーム</span><span class="sec-tag">入力フォーム</span></div>
+  <div class="sec-body">
+    <div class="cols2" style="margin-bottom:6px">
+      <div class="block">お名前 <span style="font-size:9px;color:#c00">必須</span><br><div style="height:20px;background:#ebebeb;border-radius:4px;margin-top:4px"></div></div>
+      <div class="block">電話番号 <span style="font-size:9px;color:#c00">必須</span><br><div style="height:20px;background:#ebebeb;border-radius:4px;margin-top:4px"></div></div>
+    </div>
+    <div class="block" style="margin-bottom:6px">工事場所の住所<br><div style="height:20px;background:#ebebeb;border-radius:4px;margin-top:4px"></div></div>
+    <div class="block" style="margin-bottom:6px">ご希望のリフォーム内容（チェックボックス複数選択）<br><div style="height:30px;background:#ebebeb;border-radius:4px;margin-top:4px"></div></div>
+    <div class="block cta" style="text-align:center;padding:10px">無料見積もりを申し込む（最短30秒・完全無料）</div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="section">
+  <div class="sec-head"><span class="sec-name">フッター</span></div>
+  <div class="sec-body">
+    <div class="cols3">
+      <div class="block">🏠 〇〇リフォーム<br><span style="font-size:10px">申込時に金額確定・追加費用なし<br>リフォームの完了は、お付き合いのはじまりです。</span></div>
+      <div class="block" style="font-size:10px">メニューリンク<br>まず確認 / 不安解消 / メニュー…</div>
+      <div class="block" style="font-size:10px">お問い合わせ<br>📞 受付9:00〜18:00 土日祝対応<br>プライバシーポリシー / 会社概要</div>
+    </div>
+    <div class="note" style="text-align:center;margin-top:8px">© 2026 〇〇リフォーム ｜ 建設業許可 東京都知事許可</div>
+  </div>
+</div>
+
+<!-- FLOAT BAR -->
+<div class="section" style="border-color:#b5d4f4">
+  <div class="sec-head"><span class="sec-name">フローティングバー（スクロール後に表示）</span><span class="sec-tag">fixed bottom</span></div>
+  <div class="sec-body">
+    <div class="row">
+      <div class="block" style="flex:1;text-align:center;font-size:11px">📞 電話</div>
+      <div class="block cta" style="flex:2;text-align:center;font-size:11px">無料見積もりを申し込む</div>
+      <div class="block" style="flex:1;text-align:center;font-size:11px">📚 事例集</div>
+    </div>
+  </div>
+</div>
+
+<div class="note" style="text-align:center;margin-top:12px;font-size:10px">
+  <span class="badge">📷 画像差し替え箇所</span>
+  <span class="badge">🟢 緑 = CTA</span>
+  <span class="badge">🟡 黄 = 注目</span>
+  <span class="badge">🔵 青 = 情報</span>
+</div>
+
+</div>
+</body>
+</html>
